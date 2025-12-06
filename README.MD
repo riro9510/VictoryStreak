@@ -56,7 +56,6 @@ This project helped me understand how composables, modifiers, animations, and st
 
 # Useful Websites
 
-{Make a list of websites that you found helpful in this project}
 
 [Android Developers – Jetpack Compose] (https://developer.android.com/compose)
 
@@ -68,7 +67,6 @@ This project helped me understand how composables, modifiers, animations, and st
 
 # Future Work
 
-{Make a list of things that you need to fix, improve, and add in the future.}
 
 Add more lesson modes and interactive exercises
 
