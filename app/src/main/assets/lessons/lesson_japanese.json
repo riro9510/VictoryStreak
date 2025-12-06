@@ -1,0 +1,8 @@
+[
+  {"id":1,"word":"Konnichiwa","translation":"Hello","example":"Konnichiwa! Genki desu ka?"},
+  {"id":2,"word":"Arigatou","translation":"Thank you","example":"Arigatou gozaimasu!"},
+  {"id":3,"word":"Mizu","translation":"Water","example":"Mizu onegaishimasu"},
+  {"id":4,"word":"Tomodachi","translation":"Friend","example":"Kare wa watashi no tomodachi desu"},
+  {"id":5,"word":"Ie","translation":"House","example":"Watashi no ie wa ookii desu"},
+  {"id":6,"word":"Oyasumi","translation":"Good night","example":"Oyasumi nasai"}
+]

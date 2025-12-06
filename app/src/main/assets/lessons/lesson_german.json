@@ -1,0 +1,8 @@
+[
+  {"id":1,"word":"Hallo","translation":"Hello","example":"Hallo! Wie geht es dir?"},
+  {"id":2,"word":"Danke","translation":"Thank you","example":"Vielen Dank für alles!"},
+  {"id":3,"word":"Wasser","translation":"Water","example":"Ich möchte bitte Wasser"},
+  {"id":4,"word":"Freund","translation":"Friend","example":"Er ist mein bester Freund"},
+  {"id":5,"word":"Haus","translation":"House","example":"Ich wohne in einem großen Haus"},
+  {"id":6,"word":"Gute Nacht","translation":"Good night","example":"Gute Nacht und schlaf gut"}
+]
